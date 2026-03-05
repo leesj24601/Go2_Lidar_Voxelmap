@@ -120,6 +120,14 @@ cd <PATH_TO_ISAACLAB> # e.g., /home/cvr/Desktop/sj/IsaacLab
 ### 2. 4D LiDAR & Voxel Mapping
 To evaluate the 4D LiDAR integration combined with our custom ROS 2 Voxel mapping pipeline, please launch three separate terminals.
 
+#### 🎥 Demonstration Video
+<div align="center">
+  <a href="https://youtu.be/os_lVsd_DJY">
+    <img src="https://img.youtube.com/vi/os_lVsd_DJY/0.jpg" alt="4D LiDAR & Voxel Mapping Demonstration" width="600">
+  </a>
+  <p><i>Click the image to watch the Voxel mapping in action.</i></p>
+</div>
+
 #### 💻 Quick Start
 
 **Terminal A**: Launch Isaac Lab with LiDAR Simulation
