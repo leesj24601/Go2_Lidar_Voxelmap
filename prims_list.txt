@@ -1,0 +1,4 @@
+Prims in root/World:
+- envs
+- ground
+- skyLight
