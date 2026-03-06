@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Go2 SLAM System - 발표용 PDF 개요 문서 생성.
+Go2 SLAM System - 발표용 PDF 개요 문서 생성
 """
 
 from reportlab.lib.pagesizes import A4
